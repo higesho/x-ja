@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X-Tension 日本語化パッチ — X シリーズ 日本語化プロジェクト</title>
+<meta name="description" content="Egosoft の宇宙シミュレーション X-Tension を日本語で遊べるようにする、非公式のファンメイドパッチ。Steam 版に対応。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="X-Tension 日本語化パッチ">
+<meta property="og:description" content="Egosoft の宇宙シミュレーション X-Tension を日本語で遊べるようにする、非公式のファンメイドパッチ。Steam 版に対応。">
+<meta property="og:url" content="https://higesho.github.io/x-ja/xtension/">
+<meta property="og:image" content="https://higesho.github.io/x-ja/xtension/img/title.jpg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="jpn" id="jpn"><div class="jpn-band"><a class="jpn-home" href="https://higesho.github.io/ja/">日本語化プロジェクト</a></div></header>
+<script src="https://higesho.github.io/ja/nav.js"></script>
+
+<main class="band">
+<section class="hero">
+<p class="sub">X-Tension</p>
+<h1>X-Tension 日本語化パッチ</h1>
+<p class="tag">Steam 版の「X-Tension」（エックス・テンション）を日本語で遊べるようにする、非公式のファンメイドパッチです。
+メニュー、宙域・船・商品の説明、任務の文、航行日誌、設定の画面を日本語にし、
+冒頭のムービーの語りと、無線やステーションの放送、船載コンピュータの声に日本語の字幕を付けます。
+ゲームのフォルダにファイルを置くだけで日本語になり、消せば英語に戻ります。</p>
+<p><a class="dl" href="https://github.com/higesho/x-ja/releases/tag/xtension-v1.0">ダウンロード（GitHub）</a></p>
+</section>
+
+<div class="text">
+<h2>どんなゲーム？</h2>
+<p>X-Tension は、2000年にドイツの Egosoft が発売した宇宙シミュレーションです。「X: Beyond the Frontier」の続きにあたります。</p>
+<p>舞台は、ジャンプゲートでつながれた広い宇宙です。決まった筋道はなく、小さな船と少しの資金から始めて、
+安く仕入れて高く売る交易、海賊やゼノンとの戦闘、ステーションで受ける任務などで力をつけていきます。</p>
+<p>資金がたまれば、戦闘機から輸送船までいろいろな船に乗り換えたり、自分の工場を建てて船団に働かせたりできます。
+アルゴン、ボロン、スプリット、パラニド、テラディの五つの種族は、それぞれに気質も商売の仕方も違います。</p>
+</div>
+
+<h2>画面</h2>
+<div class="shots">
+  <figure><img src="img/title.jpg" alt="タイトル画面と日本語のメニュー" loading="lazy"><figcaption>タイトル</figcaption></figure>
+  <figure><img src="img/intro.jpg" alt="日本語の字幕が付いた冒頭のムービー" loading="lazy"><figcaption>冒頭のムービー</figcaption></figure>
+  <figure><img src="img/cockpit.jpg" alt="操縦席の画面に出るヒント" loading="lazy"><figcaption>操縦席</figcaption></figure>
+  <figure><img src="img/dock.jpg" alt="ステーションに着艦する船と、歓迎の放送の字幕" loading="lazy"><figcaption>着艦と歓迎の放送</figcaption></figure>
+  <figure><img src="img/comm.jpg" alt="ほかの船との通信と返事の字幕" loading="lazy"><figcaption>通信</figcaption></figure>
+  <figure><img src="img/map.jpg" alt="銀河図とアルゴン・プライムの説明" loading="lazy"><figcaption>銀河図</figcaption></figure>
+  <figure><img src="img/trade.jpg" alt="ステーションでの交易の画面" loading="lazy"><figcaption>交易</figcaption></figure>
+</div>
+
+<div class="text">
+<h2>入れ方</h2>
+<ol>
+<li>ダウンロードした <code>X-Tension_JP.zip</code> を展開します。</li>
+<li>中の <code>winmm.dll</code> と <code>X-Tension_JP</code> フォルダを、ゲームのフォルダ（<code>X-TENSION.exe</code> があるフォルダ）にコピーします。Steam のライブラリで X-Tension を右クリックし、「管理」→「ローカルファイルを閲覧」を選ぶと、ゲームのフォルダが開きます。</li>
+<li>いつもどおり起動します。</li>
+</ol>
+<p>ゲームのファイルは書き換えません。</p>
+
+<h2>外し方</h2>
+<p>置いた <code>winmm.dll</code> と <code>X-Tension_JP</code> フォルダを消します。英語に戻ります。</p>
+
+<h2>遊ぶときの注意</h2>
+<ul>
+<li>キーの割り当ては英語版と同じです。声は英語のままです。</li>
+<li>新しくゲームを始めることをおすすめします。英語版で作ったセーブも読めますが、セーブに記録された船や施設の名前などは英語のまま表示されます。</li>
+<li>日本語で遊んだセーブを、パッチを外して読むと、セーブに記録された名前が化けて表示されることがあります。</li>
+<li>訳文は <code>X-Tension_JP\text.tsv</code>、字幕は <code>subs.tsv</code>、設定の画面は <code>ui.tsv</code> にあります（どれも UTF-8）。直すと、次に起動したときから反映されます。</li>
+<li>確かめたのは Steam 版です。パッチはゲームの中の必要な場所を起動のたびに探します。見つからない部分は英語のままになります。</li>
+</ul>
+
+<h2>更新の記録</h2>
+<ul>
+<li>v1.0（2026-12-23）: 最初の公開。</li>
+</ul>
+
+<h2>ご意見・誤訳の報告</h2>
+<p>誤訳や不自然な訳に気づいたら、<a href="https://github.com/higesho/x-ja/issues">GitHub の Issues</a> で教えてください。</p>
+
+<h2>クレジット</h2>
+<ul>
+<li>このパッチの使用は自己責任でお願いします。</li>
+<li>画面の文字は東雲フォント（The Electronic Font Open Laboratory、パブリックドメイン）と美咲フォント（Copyright (C) 2002-2021 Num Kadoma）です。字幕と 3D のメニューの文字は BIZ UDPゴシック（Copyright 2022 The BIZ UDGothic Project Authors、SIL Open Font License 1.1）です。</li>
+<li>配布物に原作のプログラムやデータは入っていません。</li>
+</ul>
+</div>
+</main>
+
+<footer class="foot"><div class="band">
+  <p>非公式のファン翻訳です。開発元・販売元とは関係ありません。</p>
+  <p>X: Beyond the Frontier と X-Tension は Egosoft の作品です。ゲームの画像・文章の権利は原作の権利者にあります。</p>
+</div></footer>
+</body>
+</html>
