@@ -10,7 +10,7 @@ Egosoft の宇宙シミュレーション、X シリーズを日本語で遊べ�
 
 | 作品 | 状態 | ダウンロード |
 |---|---|---|
-| X: Beyond the Frontier | 準備中 | |
+| X: Beyond the Frontier | 公開中 | [XBTF_JP.zip](https://github.com/higesho/x-ja/releases/tag/xbtf-v1.0) |
 | X-Tension | 公開中 | [X-Tension_JP.zip](https://github.com/higesho/x-ja/releases/tag/xtension-v1.0) |
 
 入れ方と外し方は、サイトの各作品のページをご覧ください。
@@ -18,8 +18,8 @@ Egosoft の宇宙シミュレーション、X シリーズを日本語で遊べ�
 
 ## ソース
 
-`src/xtension/` は X-Tension の日本語化 DLL（ゲームのフォルダに置く `winmm.dll`）のソースです。
-Visual Studio 2022 の `build.bat` でビルドします（`build.bat test` は確認用の版）。フックには [MinHook](https://github.com/TsudaKageyu/minhook) を使うので、`src/xtension/minhook/` に置いてからビルドしてください。
+`src/xbtf/` は X: Beyond the Frontier、`src/xtension/` は X-Tension の日本語化 DLL（ゲームのフォルダに置く `winmm.dll`）のソースです。
+Visual Studio 2022 の `build.bat` でビルドします（`build.bat test` は確認用の版）。フックには [MinHook](https://github.com/TsudaKageyu/minhook) を使うので、それぞれのフォルダの `minhook/` に置いてからビルドしてください。
 
 DLL はゲームの中の位置を固定値で持たず、起動時に形で探します。
 
@@ -32,5 +32,5 @@ DLL はゲームの中の位置を固定値で持たず、起動時に形で探�
 - X: Beyond the Frontier と X-Tension は Egosoft の作品です。ゲームの画像・文章の権利は原作の権利者にあります。
 - 東雲フォント: The Electronic Font Open Laboratory。パブリックドメインです。
 - 美咲フォント: Copyright (C) 2002-2021 Num Kadoma。自由に利用・複製・再配布できるフリーソフトウエアです。
-- BIZ UDPゴシック: Copyright 2022 The BIZ UDGothic Project Authors。SIL Open Font License 1.1 です。
+- BIZ UDゴシック・BIZ UDPゴシック: Copyright 2022 The BIZ UDGothic Project Authors。SIL Open Font License 1.1 です。
 - `src/` にあるプログラムのソースは MIT ライセンスです（LICENSE）。
