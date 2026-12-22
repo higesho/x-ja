@@ -184,16 +184,6 @@ static uint8_t *__fastcall h_load(const char *name, int flags)
 #ifdef XJP_TEST
     if (!r || name[0] == 'T') if (name[0] != 'T' || name[1] != 'e') glog("load %s -> %p %d", name, r, *size);
 #endif
-#ifdef XJP_TEST
-    /* 試験用: 「チートが有効か」の判定（語番地 0x7d7dd の 6 24 33 7 df74）を飛び越えさせる */
-    if (r && getenv("XJP_CHEAT") && (name[0] == 'L' || name[0] == 'l') && strstr(name, "001.")) {
-        uint8_t *c = r + 8 + 0x7d7dd * 2; static const uint8_t was[] = { 0,6, 0,0x24, 0,0x33, 0,7, 0xdf,0x74 }, now[] = { 0,0x31, 0,7, 0xd7,0xe2 };
-        if (!memcmp(c, was, 10)) { memcpy(c, now, 6); glog("cheat on"); } else glog("cheat: 別の版");
-        { static const uint8_t f[] = { 0,9, 0,5, 0,2, 0,0x37, 0x20,0x1c }, w[] = { 0,0x31, 0,7, 0xd9,0xd4 },
-              g[] = { 0,10, 0,10, 0,1, 8,0x34, 0,0x39, 0,7, 0xcb,0xe3, 0x17,0x22, 0,0x2c, 0,5, 0,1, 0,10, 0,1, 8,0x34, 0,0x39, 0,7, 0xc1,0x25, 0x17,0x63, 0,0x2c, 0,0x2e, 0,1, 0,0x31, 0,7, 0xda,0x7f };
-          c = r + 8 + 0x7d9c9 * 2; if (!memcmp(c, f, sizeof f)) { memcpy(c, w, sizeof w); memcpy(r + 8 + 0x7d9d4 * 2, g, sizeof g); glog("Shift+D = 即時着艦"); } else glog("着艦: 別の版"); }
-    }
-#endif
     if (!r || g_en || (name[0] != 'T' && name[0] != 't') || name[1] != '/' || (page = atoi(name + 2)) < 1000) return r;
     b = rebuild((char *)r, *size, page, &n);
     g = (uint8_t *)((ALLOC_t)g_addr[S_ALLOC])(n + 1, flags);
